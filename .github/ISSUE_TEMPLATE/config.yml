@@ -3,3 +3,6 @@ contact_links:
   - name: 🧑‍🤝‍🧑 Community Discord
     url: https://discord.gg/6UyHPeGZAC
     about: Interact with the Mintplex Labs community here by asking for help, discussing and more!
+  - name: 💳 Billing & Account Support (Hosted Instance)
+    url: https://github.com/Mintplex-Labs/anything-llm/blob/master/SUPPORT.md
+    about: For billing, invoices, or account questions about the hosted service, please see our Support guide.
