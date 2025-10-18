@@ -13,11 +13,12 @@ export default function ImportedSkillList({
         <p>
           Learn about agent skills in the{" "}
           <a
-            href="https://docs.anythingllm.com/agent/custom/developer-guide"
+            href="https://docs.anyallm.com/agent/custom/developer-guide"
             target="_blank"
+            rel="noreferrer"
             className="text-theme-text-secondary underline hover:text-cta-button"
           >
-            AnythingLLM Agent Docs
+            مستندات وكيل AnyaLLM
           </a>
           .
         </p>
@@ -58,3 +59,4 @@ export default function ImportedSkillList({
     </div>
   );
 }
+
